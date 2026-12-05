@@ -1,0 +1,6 @@
+.DS_Store
+*.log
+__pycache__/
+.venv/
+scripts/collocations_export.json
+scripts/_tmp_mp3/

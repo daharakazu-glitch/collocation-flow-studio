@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collocation Flow Studio — レベル別・英語コロケーション音声習得スタジオ</title>
+  <meta name="description" content="ネイティブの自然な語結合（コロケーション）をLv.1初級〜Lv.3上級まで体系習得。NG直訳比較・US/UKニューラル音声・録音シャドウイング・4択模試・PDF問題印刷対応。" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- App Hero Header (No-Print) -->
+  <header class="app-header no-print">
+    <div class="header-inner">
+      <div class="brand-block">
+        <div class="brand-logo" aria-hidden="true">🔗</div>
+        <div>
+          <div class="brand-eyebrow">NATURAL ENGLISH WORD PARTNERSHIPS ・ LV.1 – LV.3</div>
+          <h1 class="brand-title">Collocation Flow Studio</h1>
+          <p class="brand-subtitle">「直訳の不自然な英語」を卒業する — 音声・NG比較・録音シャドウイング・4択模試・PDF印刷統合スタジオ</p>
+        </div>
+      </div>
+
+      <div class="header-right">
+        <div class="status-chips-row">
+          <span id="hdr-neural-badge" class="hdr-chip">🔊 音声エンジン準備中...</span>
+          <span id="hdr-streak-badge" class="hdr-chip">🔥 0日連続</span>
+          <span id="hdr-score-badge" class="hdr-chip accent">🎯 習熟度 0 pt</span>
+        </div>
+
+        <div class="quick-toolbar" aria-label="表示フォント・文字サイズ・テーマ切替">
+          <label class="sr-only" for="quick-font-select">表示フォント</label>
+          <select id="quick-font-select" class="toolbar-select" title="表示フォント切替（Times New Roman / Arial ほか）"></select>
+          <div class="size-stepper" role="group" aria-label="文字サイズ調整">
+            <button type="button" id="btn-font-smaller" class="step-btn" title="文字を小さく">A−</button>
+            <button type="button" id="btn-font-reset" class="step-btn val" title="標準サイズ (100%) に戻す">100%</button>
+            <button type="button" id="btn-font-larger" class="step-btn" title="文字を大きく">A＋</button>
+          </div>
+          <button type="button" id="btn-theme-toggle" class="toolbar-btn" title="ダーク / ライト切替">🌙 ダーク</button>
+          <button type="button" id="btn-open-settings" class="toolbar-btn" title="詳細設定・データ保存">⚙️ 設定</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main 5-Tab Navigation -->
+    <nav class="main-tabs" role="tablist" aria-label="メイン機能切替">
+      <button type="button" role="tab" aria-selected="true" class="tab-btn active" data-tab="practice">
+        🎧 音声練習スタジオ
+      </button>
+      <button type="button" role="tab" aria-selected="false" class="tab-btn" data-tab="library">
+        📚 コロケーション図鑑 <span id="tab-lib-count" class="tab-pill">120</span>
+      </button>
+      <button type="button" role="tab" aria-selected="false" class="tab-btn" data-tab="mock">
+        🏆 レベル別4択模試
+      </button>
+      <button type="button" role="tab" aria-selected="false" class="tab-btn" data-tab="print">
+        🖨️ 問題選択・PDF印刷
+      </button>
+      <button type="button" role="tab" aria-selected="false" class="tab-btn" data-tab="progress">
+        📊 学習分析・履歴
+      </button>
+    </nav>
+  </header>
+
+  <main class="app-main">
+    <!-- ==========================================================
+         TAB 1: 音声練習スタジオ (Practice Studio)
+         ========================================================== -->
+    <section id="tab-practice" class="tab-pane no-print" role="tabpanel">
+      <!-- Filter & Playlist Bar -->
+      <div class="studio-top-bar surface-card">
+        <div class="level-pills" role="group" aria-label="レベル絞り込み">
+          <button type="button" class="pill-btn active" data-prac-level="all">すべて (120)</button>
+          <button type="button" class="pill-btn lv1" data-prac-level="1">🌱 Lv.1 基礎</button>
+          <button type="button" class="pill-btn lv2" data-prac-level="2">🚀 Lv.2 実戦</button>
+          <button type="button" class="pill-btn lv3" data-prac-level="3">👑 Lv.3 上級</button>
+        </div>
+
+        <div class="studio-filters-right">
+          <select id="prac-filter-category" class="ctrl-select" aria-label="カテゴリー絞り込み"></select>
+          <select id="prac-filter-status" class="ctrl-select" aria-label="習得状態絞り込み">
+            <option value="all">すべての状態</option>
+            <option value="new">未学習のみ</option>
+            <option value="learning">練習中のみ</option>
+            <option value="mastered">習得済みのみ</option>
+            <option value="favorite">★ お気に入りのみ</option>
+          </select>
+          <button type="button" id="btn-prac-shuffle" class="btn-secondary">🔀 シャッフル</button>
+        </div>
+      </div>
+
+      <!-- Custom Queue Banner (shown when launched from Library or Mock Wrong Items) -->
+      <div id="prac-queue-banner" class="queue-banner" hidden>
+        <span id="prac-queue-label">🎯 特別演習モード</span>
+        <button type="button" id="btn-prac-clear-queue" class="mini-btn">✕ 通常リストに戻す</button>
+      </div>
+
+      <!-- 4 Practice Modes + Audio Preferences -->
+      <div class="mode-bar surface-card">
+        <div class="mode-tabs" role="group" aria-label="練習モード選択">
+          <button type="button" class="mode-btn active" data-prac-mode="flow">🎧 英語耳フロー</button>
+          <button type="button" class="mode-btn" data-prac-mode="shadow">🗣️ シャドウイング</button>
+          <button type="button" class="mode-btn" data-prac-mode="output">⚡ 瞬間アウトプット</button>
+          <button type="button" class="mode-btn" data-prac-mode="autoplay">🔁 連続聞き流し</button>
+        </div>
+
+        <div class="mode-sub-row">
+          <p id="prac-mode-hint" class="mode-hint"></p>
+          <div class="mode-right-ctrls">
+            <label class="inline-ctrl">
+              <span>読み上げ範囲:</span>
+              <select id="prac-speak-target" class="ctrl-select compact"></select>
+            </label>
+            <button type="button" id="btn-prac-toggle-en" class="mini-btn">🙈 英文を隠す (H)</button>
+            <button type="button" id="btn-prac-toggle-ng" class="mini-btn active">❌ NG直訳表示</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Empty State -->
+      <div id="prac-empty-state" class="empty-panel surface-card" hidden>
+        <p>現在の絞り込み条件に該当するコロケーションがありません。フィルタ条件を変更してください。</p>
+      </div>
+
+      <!-- Main Collocation Studio Card -->
+      <div id="prac-card-wrap" class="studio-card surface-card">
+        <div class="card-meta-header">
+          <div class="card-meta-left">
+            <span id="prac-counter" class="counter-pill">1 / 120</span>
+            <span id="prac-item-id" class="id-chip">#001</span>
+            <span id="prac-level-badge" class="level-badge lvl-1">🌱 Lv.1</span>
+            <span id="prac-cat-badge" class="cat-chip">⚡ 動詞＋名詞</span>
+            <span id="prac-status-badge" class="status-pill st-new">未学習</span>
+          </div>
+          <div class="card-meta-right">
+            <span id="prac-item-stats" class="meta-stats-txt">再生 0回</span>
+            <button type="button" id="btn-prac-fav" class="fav-btn">☆ お気に入り</button>
+          </div>
+        </div>
+
+        <!-- Hero Collocation vs NG Literal Trap -->
+        <div class="collocation-hero-box">
+          <div class="collocation-main-line">
+            <span class="native-ok-tag">⭕ ネイティブ表現</span>
+            <h2 id="prac-collocation-words" class="collocation-display">make a mistake</h2>
+          </div>
+
+          <div id="prac-ng-box" class="ng-trap-card">
+            <span class="ng-label">⚠️ 日本人に多いNG直訳ミス</span>
+            <strong id="prac-ng-text" class="ng-value">× do a mistake</strong>
+          </div>
+
+          <p id="prac-ja" class="collocation-ja">間違いをする・ミスをする</p>
+        </div>
+
+        <!-- Context Example Sentence with Word-Level Highlight -->
+        <div class="sentence-stage">
+          <div class="stage-label">📖 実戦ネイティブ例文（単語ハイライト同期）</div>
+          <p id="prac-sentence-words" class="sentence-en"></p>
+          <p id="prac-sentence-ja" class="sentence-ja"></p>
+          <div class="tip-callout">
+            <span class="tip-icon">💡 語感・リンキングのコツ:</span>
+            <span id="prac-tip"></span>
+          </div>
+        </div>
+
+        <!-- Audio Transport & Speed / Accent Bar -->
+        <div class="audio-transport-panel">
+          <div class="transport-primary-row">
+            <button type="button" id="btn-prac-main-play" class="btn-main-play">▶ メイン再生 (Space)</button>
+            <div class="quick-play-group">
+              <button type="button" id="btn-prac-play-us" class="btn-quick-audio">🇺🇸 US再生</button>
+              <button type="button" id="btn-prac-play-uk" class="btn-quick-audio">🇬🇧 UK再生</button>
+              <button type="button" id="btn-prac-play-slow" class="btn-quick-audio">🐢 ゆっくり (S)</button>
+              <button type="button" id="btn-prac-play-col" class="btn-quick-audio">🔗 語句のみ</button>
+            </div>
+          </div>
+
+          <div class="transport-secondary-row">
+            <div class="accent-seg" role="group" aria-label="メインアクセント">
+              <button type="button" class="seg-btn active" data-prac-accent="us">🇺🇸 US (米)</button>
+              <button type="button" class="seg-btn" data-prac-accent="uk">🇬🇧 UK (英)</button>
+              <button type="button" class="seg-btn" data-prac-accent="mix">🌐 US↔UK交互</button>
+            </div>
+
+            <label class="speed-control">
+              <span>速度 <strong id="prac-rate-val">1.00x</strong></span>
+              <input type="range" id="prac-rate-slider" min="0.65" max="1.35" step="0.05" value="1.00" />
+            </label>
+          </div>
+
+          <div class="audio-progress-wrap">
+            <div class="audio-progress-track">
+              <div id="prac-audio-progress" class="audio-progress-fill"></div>
+            </div>
+            <span id="prac-audio-status" class="audio-status-txt">待機中</span>
+          </div>
+        </div>
+
+        <!-- Inline Quick 4-Choice Check -->
+        <div class="inline-quiz-section">
+          <button type="button" id="btn-prac-quiz-toggle" class="btn-quiz-toggle">📝 この表現を4択穴埋めで即チェック</button>
+          <div id="prac-inline-quiz" class="inline-quiz-body" hidden></div>
+        </div>
+
+        <!-- Voice Recorder, Waveform Visualizer & Pronunciation AI -->
+        <div class="recorder-panel">
+          <div class="recorder-header">
+            <div>
+              <strong>🎙️ 録音シャドウイング ＆ お手本聴き比べスタジオ</strong>
+              <p id="rec-status-text" class="rec-sub">自分の発音を録音して、ネイティブ音声と連続で聴き比べ（A/B比較）できます。</p>
+            </div>
+            <canvas id="prac-wave-canvas" class="wave-canvas" width="240" height="44"></canvas>
+          </div>
+          <div class="recorder-btns">
+            <button type="button" id="btn-rec-toggle" class="btn-rec">🎙️ 録音開始 (R)</button>
+            <button type="button" id="btn-rec-play" class="btn-secondary" disabled>▶ 自分の声</button>
+            <button type="button" id="btn-rec-compare" class="btn-secondary" disabled>🔄 お手本 → 自分の声 (A)</button>
+            <button type="button" id="btn-pron-check" class="btn-secondary accent-outline">🎯 AI発音チェック</button>
+          </div>
+          <div id="pron-result-box" class="pron-result-box" hidden></div>
+        </div>
+
+        <!-- Card Navigation & Mastery Actions -->
+        <div class="card-bottom-nav">
+          <button type="button" id="btn-prac-prev" class="btn-nav">◀ 前へ (←)</button>
+          <div class="mastery-btns">
+            <button type="button" id="btn-status-learning" class="btn-secondary">📌 練習中にする</button>
+            <button type="button" id="btn-status-mastered" class="btn-mastery">✅ 習得済みにする (M)</button>
+          </div>
+          <button type="button" id="btn-prac-next" class="btn-nav">次へ (→) ▶</button>
+        </div>
+
+        <p class="shortcut-bar">
+          ⌨️ ショートカット: <kbd>Space</kbd> 再生/停止 ・ <kbd>←</kbd><kbd>→</kbd> 前後カード ・ <kbd>S</kbd> ゆっくり再生 ・ <kbd>R</kbd> 録音 ・ <kbd>A</kbd> 聴き比べ ・ <kbd>H</kbd> 英文マスク ・ <kbd>M</kbd> 習得済
+        </p>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         TAB 2: コロケーション図鑑 (120+ Explorer Library)
+         ========================================================== -->
+    <section id="tab-library" class="tab-pane no-print" role="tabpanel" hidden>
+      <div class="lib-toolbar surface-card">
+        <div class="lib-filters-row">
+          <input type="search" id="lib-search" class="ctrl-input search-grow" placeholder="🔎 英語・日本語・NG表現・例文キーワードで検索（例: deadline, mistake, 責任）..." />
+          <select id="lib-filter-level" class="ctrl-select">
+            <option value="all">全レベル (Lv.1–3)</option>
+            <option value="1">🌱 Lv.1 初級・日常基礎</option>
+            <option value="2">🚀 Lv.2 中級・ビジネス実戦</option>
+            <option value="3">👑 Lv.3 上級・洗練表現</option>
+          </select>
+          <select id="lib-filter-category" class="ctrl-select"></select>
+          <select id="lib-filter-status" class="ctrl-select">
+            <option value="all">すべての状態</option>
+            <option value="new">未学習</option>
+            <option value="learning">練習中</option>
+            <option value="mastered">習得済み</option>
+            <option value="favorite">★ お気に入り</option>
+            <option value="custom">⭐ マイ追加アイテム</option>
+          </select>
+        </div>
+
+        <div class="lib-actions-row">
+          <span id="lib-count-label" class="count-label">表示中 120 件 / 全 120 件</span>
+          <div class="lib-action-btns">
+            <button type="button" id="btn-lib-practice-filtered" class="btn-secondary">🎧 表示中のリストを練習スタジオで特訓</button>
+            <button type="button" id="btn-lib-open-add" class="btn-primary">＋ マイコロケーション追加</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="lib-grid" class="lib-grid"></div>
+    </section>
+
+    <!-- ==========================================================
+         TAB 3: レベル別4択模試 (Timed Mock Exam)
+         ========================================================== -->
+    <section id="tab-mock" class="tab-pane no-print" role="tabpanel" hidden>
+      <!-- Lobby -->
+      <div id="mock-lobby">
+        <div class="section-intro surface-card">
+          <h2>🏆 レベル別・コロケーション4択実力模試</h2>
+          <p>「make / do / take / heavy / strong / pose / mitigate」など、直訳知識だけでは迷いやすい自然な結びつきを制限時間付きでテストします。</p>
+          <div id="mock-lobby-recent"></div>
+        </div>
+        <div id="mock-course-grid" class="course-grid"></div>
+      </div>
+
+      <!-- Active Exam Runner -->
+      <div id="mock-runner" hidden>
+        <div class="mock-topbar surface-card">
+          <div>
+            <h2 id="mock-active-title" class="mock-title">模試実行中</h2>
+            <span id="mock-progress-label" class="muted-note">Q.1 / 20</span>
+          </div>
+          <div class="mock-topbar-right">
+            <span id="mock-timer" class="timer-pill">⏱ 10:00</span>
+            <button type="button" id="btn-mock-flag" class="btn-secondary">🏳️ 見直しフラグ</button>
+            <button type="button" id="btn-mock-submit" class="btn-primary">採点して終了 ✓</button>
+            <button type="button" id="btn-mock-abort" class="mini-btn">中断</button>
+          </div>
+        </div>
+
+        <div class="mock-layout">
+          <div class="mock-question-card surface-card">
+            <div id="mock-q-meta" class="card-meta-left"></div>
+            <p id="mock-stem" class="mock-stem-txt"></p>
+
+            <div class="mock-hint-row">
+              <button type="button" id="btn-mock-hint" class="mini-btn">💡 日本語訳ヒントを見る</button>
+              <p id="mock-hint-text" class="mock-hint-txt" hidden></p>
+            </div>
+
+            <div id="mock-choices" class="mock-choices-list"></div>
+
+            <div class="mock-nav-row">
+              <button type="button" id="btn-mock-prev" class="btn-nav">◀ 前の問題</button>
+              <button type="button" id="btn-mock-next" class="btn-nav">次の問題 ▶</button>
+            </div>
+          </div>
+
+          <aside class="mock-sheet-card surface-card">
+            <h3>解答マークシート一覧</h3>
+            <p class="muted-note">番号クリックでジャンプ（🚩は見直しフラグ）</p>
+            <div id="mock-sheet-grid" class="sheet-grid"></div>
+          </aside>
+        </div>
+      </div>
+
+      <!-- Exam Result & Review -->
+      <div id="mock-result" hidden>
+        <div class="result-hero-card surface-card">
+          <div id="mock-result-summary" class="result-summary-flex"></div>
+          <div class="result-actions">
+            <button type="button" id="btn-mock-review-wrong" class="btn-primary">🎧 間違えた問題を練習スタジオで特訓する</button>
+            <button type="button" id="btn-mock-retry" class="btn-secondary">🔄 コース選択に戻る</button>
+          </div>
+        </div>
+
+        <h3 class="sub-heading">📖 全問解答・NG直訳トラップ解説（ワンタップ音声再生つき）</h3>
+        <div id="mock-review-list" class="review-list"></div>
+      </div>
+    </section>
+
+    <!-- ==========================================================
+         TAB 4: 問題選択・PDF印刷シート作成 (Print & PDF Builder)
+         ========================================================== -->
+    <section id="tab-print" class="tab-pane" role="tabpanel" hidden>
+      <div class="print-builder-controls surface-card no-print">
+        <div class="print-head-row">
+          <div>
+            <h2>🖨️ 問題選択 ＆ A4 PDFプリント作成ビルダー</h2>
+            <p class="muted-note">自由な問題ピックアップで「4択穴埋めテスト冊子（別ページ解答つき）」または「暗記チェック一覧シート」をA4印刷・PDF保存できます。</p>
+          </div>
+          <button type="button" id="btn-print-exec" class="btn-primary btn-lg">🖨️ A4印刷 / PDFとして保存</button>
+        </div>
+
+        <div class="print-options-grid">
+          <div class="print-mode-switch" role="group" aria-label="印刷フォーマット">
+            <button type="button" class="mode-btn active" data-print-mode="test">📝 4択穴埋めテスト冊子（解答別紙）</button>
+            <button type="button" class="mode-btn" data-print-mode="sheet">📋 コロケーション暗記チェック一覧表</button>
+          </div>
+
+          <label class="field-inline">
+            <span>プリント表題:</span>
+            <input type="text" id="print-title-input" class="ctrl-input" value="Collocation Flow Studio — 厳選コロケーション演習シート" />
+          </label>
+
+          <label class="field-inline">
+            <span>印刷フォント:</span>
+            <select id="print-font-select" class="ctrl-select"></select>
+          </label>
+        </div>
+
+        <div class="print-filter-bar">
+          <select id="print-filter-level" class="ctrl-select">
+            <option value="all">全レベル</option>
+            <option value="1">🌱 Lv.1 基礎</option>
+            <option value="2">🚀 Lv.2 実戦</option>
+            <option value="3">👑 Lv.3 上級</option>
+          </select>
+          <select id="print-filter-category" class="ctrl-select"></select>
+          <select id="print-filter-status" class="ctrl-select">
+            <option value="all">すべての状態</option>
+            <option value="new">未学習</option>
+            <option value="learning">練習中</option>
+            <option value="mastered">習得済み</option>
+            <option value="favorite">★ お気に入り</option>
+          </select>
+
+          <button type="button" id="btn-print-select-filtered" class="mini-btn">☑ 表示中を全選択</button>
+          <button type="button" id="btn-print-random-20" class="mini-btn">🎲 ランダム20問選出</button>
+          <button type="button" id="btn-print-weak-20" class="mini-btn">🔥 未習得から20問選出</button>
+          <button type="button" id="btn-print-clear" class="mini-btn">選択解除</button>
+          <span id="print-selected-count" class="count-pill">選択中: 10 問</span>
+        </div>
+
+        <div id="print-selector-list" class="print-selector-list"></div>
+      </div>
+
+      <!-- Live A4 Sheet Preview (Visible on Screen & Sole Printed Content in @media print) -->
+      <div id="print-preview-sheet" class="print-preview-wrapper"></div>
+    </section>
+
+    <!-- ==========================================================
+         TAB 5: 学習分析・履歴ダッシュボード (Progress & Analytics)
+         ========================================================== -->
+    <section id="tab-progress" class="tab-pane no-print" role="tabpanel" hidden>
+      <div id="prog-kpi-grid" class="kpi-grid"></div>
+
+      <div class="analytics-two-col">
+        <div class="surface-card">
+          <h3>📈 レベル別マスター進捗（Lv.1 〜 Lv.3）</h3>
+          <p class="muted-note">緑＝習得済み ／ 青紫＝練習中</p>
+          <div id="prog-level-bars" class="bars-stack"></div>
+        </div>
+
+        <div class="surface-card">
+          <h3>🗂️ カテゴリー別マスター進捗（6領域）</h3>
+          <p class="muted-note">動詞＋名詞・形容詞＋名詞・副詞結合・ビジネス・日常・議論</p>
+          <div id="prog-category-bars" class="bars-stack"></div>
+        </div>
+      </div>
+
+      <div class="analytics-two-col">
+        <div class="surface-card">
+          <h3>🗓️ 直近14日間の学習アクティビティ</h3>
+          <div id="prog-14d-chart" class="chart-14d"></div>
+        </div>
+
+        <div class="surface-card">
+          <h3>🌍 US / UK リスニングバランス ＆ 模試スコア履歴</h3>
+          <div id="prog-accent-balance" class="accent-balance-box"></div>
+          <h4 class="mini-heading">直近の模試受験ログ</h4>
+          <div id="prog-mock-history"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================
+       DIALOG 1: マイコロケーション追加モーダル
+       ========================================================== -->
+  <dialog id="modal-add-custom" class="app-dialog no-print">
+    <form id="form-add-custom" class="dialog-form">
+      <div class="dialog-head">
+        <h3>＋ マイコロケーションを新規追加</h3>
+        <button type="button" id="btn-close-custom-modal" class="icon-chip">✕</button>
+      </div>
+
+      <div class="form-grid">
+        <label>
+          <span>⭕ ネイティブコロケーション（必須）</span>
+          <input type="text" id="custom-collocation" class="ctrl-input" placeholder="例: strike a chord" required />
+        </label>
+        <label>
+          <span>❌ 注意したいNG直訳（任意）</span>
+          <input type="text" id="custom-ng" class="ctrl-input" placeholder="例: hit a chord" />
+        </label>
+        <label>
+          <span>日本語の意味（必須）</span>
+          <input type="text" id="custom-ja" class="ctrl-input" placeholder="例: 共感を呼ぶ・心に響く" required />
+        </label>
+        <div class="two-cols">
+          <label>
+            <span>レベル</span>
+            <select id="custom-level" class="ctrl-select">
+              <option value="1">🌱 Lv.1 初級</option>
+              <option value="2" selected>🚀 Lv.2 中級</option>
+              <option value="3">👑 Lv.3 上級</option>
+            </select>
+          </label>
+          <label>
+            <span>カテゴリー</span>
+            <select id="custom-category" class="ctrl-select"></select>
+          </label>
+        </div>
+        <label>
+          <span>実戦例文（英語・必須）</span>
+          <input type="text" id="custom-sentence" class="ctrl-input" placeholder="例: Her keynote speech really struck a chord with the audience." required />
+        </label>
+        <label>
+          <span>例文の日本語訳（任意）</span>
+          <input type="text" id="custom-sentence-ja" class="ctrl-input" placeholder="例: 彼女の基調講演は聴衆の心に強く響いた。" />
+        </label>
+        <label>
+          <span>語感・使い分けメモ（任意）</span>
+          <input type="text" id="custom-tip" class="ctrl-input" placeholder="例: 楽器の和音(chord)を鳴らすイメージから「感情の琴線に触れる」の意味に。" />
+        </label>
+      </div>
+
+      <div class="dialog-foot">
+        <button type="submit" class="btn-primary">マイ図鑑に追加する</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- ==========================================================
+       DIALOG 2: 表示・音声・データ管理設定モーダル
+       ========================================================== -->
+  <dialog id="modal-settings" class="app-dialog no-print">
+    <div class="dialog-form">
+      <div class="dialog-head">
+        <h3>⚙️ スタジオ設定 ＆ 学習データ管理</h3>
+        <button type="button" id="btn-close-settings" class="icon-chip">✕</button>
+      </div>
+
+      <div class="form-grid">
+        <label>
+          <span>🔤 アプリ全体の表示フォント（Times New Roman / Arial ほか）</span>
+          <select id="set-font-family" class="ctrl-select"></select>
+        </label>
+
+        <label>
+          <span>🔍 文字サイズ倍率: <strong id="set-font-size-val">100%</strong></span>
+          <input type="range" id="set-font-size" min="80" max="150" step="5" value="100" />
+        </label>
+
+        <label>
+          <span>🐢 「ゆっくり確認」時の再生速度: <strong id="set-slow-rate-val">0.78x</strong></span>
+          <input type="range" id="set-slow-rate" min="0.60" max="0.95" step="0.02" value="0.78" />
+        </label>
+
+        <label>
+          <span>💭 日本語キュー後の思考ポーズ秒数: <strong id="set-pause-sec-val">2.0秒</strong></span>
+          <input type="range" id="set-pause-sec" min="0.8" max="5.0" step="0.2" value="2.0" />
+        </label>
+
+        <label>
+          <span>🎯 1日の目標アクション数</span>
+          <input type="number" id="set-daily-goal" class="ctrl-input" min="5" max="100" value="15" />
+        </label>
+      </div>
+
+      <hr class="divider" />
+
+      <div class="backup-section">
+        <h4>💾 学習データのバックアップ・復元</h4>
+        <div class="backup-btns">
+          <button type="button" id="btn-export-json" class="btn-secondary">⬇️ JSONエクスポート</button>
+          <label class="btn-secondary file-label">
+            ⬆️ JSONインポート復元
+            <input type="file" id="input-import-json" accept="application/json,.json" hidden />
+          </label>
+          <button type="button" id="btn-reset-data" class="mini-btn danger-txt">🗑️ 全データ初期化</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
