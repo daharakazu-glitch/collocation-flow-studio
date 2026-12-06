@@ -4,6 +4,8 @@
 import { LEVELS_META, MOCK_COURSES, getCategoryMeta } from './data/index.js';
 import { store } from './storage.js';
 import { audioEngine } from './audio-engine.js';
+import { photoLoader } from './photo-loader.js';
+import { renderSentenceWithUnderline } from './collocation-hl.js';
 
 function escapeHtml(str) {
   return String(str || '')
@@ -465,26 +467,37 @@ export class MockExamView {
         const ansText = q.choices[q.answer];
         return `
           <div class="review-item ${ok ? 'is-ok' : 'is-ng'}">
-            <div class="review-head">
-              <span class="verdict-badge ${ok ? 'ok' : 'ng'}">${ok ? '⭕ 正解' : '❌ 不正解'}</span>
-              <strong>Q.${idx + 1} — ⭕ ${escapeHtml(q.collocation)}</strong>
-              <span class="ng-pill">❌ × ${escapeHtml(q.ngTrap)}</span>
-              <div class="review-audio-btns">
-                <button type="button" class="mini-btn" data-rev-play="${q.id}" data-acc="us">🔊 US</button>
-                <button type="button" class="mini-btn" data-rev-play="${q.id}" data-acc="uk">🔊 UK</button>
+            <div class="review-body-split">
+              <div class="review-text-col">
+                <div class="review-head">
+                  <span class="verdict-badge ${ok ? 'ok' : 'ng'}">${ok ? '⭕ 正解' : '❌ 不正解'}</span>
+                  <strong>Q.${idx + 1} — ⭕ ${escapeHtml(q.collocation)}</strong>
+                  <span class="ng-pill">❌ × ${escapeHtml(q.ngTrap)}</span>
+                  <div class="review-audio-btns">
+                    <button type="button" class="mini-btn" data-rev-play="${q.id}" data-acc="us">🔊 US</button>
+                    <button type="button" class="mini-btn" data-rev-play="${q.id}" data-acc="uk">🔊 UK</button>
+                  </div>
+                </div>
+                <p class="review-stem">${escapeHtml(q.quizStem)}</p>
+                <p class="review-ans-line">
+                  あなたの回答: <strong class="${ok ? 'txt-ok' : 'txt-ng'}">${escapeHtml(userText)}</strong>
+                  ${ok ? '' : ` ／ 正解: <strong class="txt-ok">${escapeHtml(ansText)}</strong>`}
+                </p>
+                <p class="review-full-sent">完成文: ${renderSentenceWithUnderline(q)}（${escapeHtml(q.sentenceJa)}）</p>
+                <p class="review-tip">💡 ${escapeHtml(q.tip)}</p>
+              </div>
+              <div class="review-thumb-wrap" hidden>
+                <img class="review-scene-thumb" data-rev-photo="${q.id}" alt="" loading="lazy" />
               </div>
             </div>
-            <p class="review-stem">${escapeHtml(q.quizStem)}</p>
-            <p class="review-ans-line">
-              あなたの回答: <strong class="${ok ? 'txt-ok' : 'txt-ng'}">${escapeHtml(userText)}</strong>
-              ${ok ? '' : ` ／ 正解: <strong class="txt-ok">${escapeHtml(ansText)}</strong>`}
-            </p>
-            <p class="review-full-sent">完成文: ${escapeHtml(q.sentence)}（${escapeHtml(q.sentenceJa)}）</p>
-            <p class="review-tip">💡 ${escapeHtml(q.tip)}</p>
           </div>
         `;
       })
       .join('');
+
+    listEl.querySelectorAll('[data-rev-photo]').forEach((img) => {
+      photoLoader.hydrateImageElement(img, Number(img.dataset.revPhoto), img.parentElement);
+    });
 
     listEl.querySelectorAll('[data-rev-play]').forEach((btn) => {
       btn.addEventListener('click', async () => {

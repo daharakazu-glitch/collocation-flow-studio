@@ -4,3 +4,4 @@ __pycache__/
 .venv/
 scripts/collocations_export.json
 scripts/_tmp_mp3/
+scripts/_tmp_photos/

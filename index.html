@@ -112,6 +112,7 @@
             </label>
             <button type="button" id="btn-prac-toggle-en" class="mini-btn">🙈 英文を隠す (H)</button>
             <button type="button" id="btn-prac-toggle-ng" class="mini-btn active">❌ NG直訳表示</button>
+            <button type="button" id="btn-prac-toggle-photo" class="mini-btn active">🖼️ イメージ写真</button>
           </div>
         </div>
       </div>
@@ -137,30 +138,39 @@
           </div>
         </div>
 
-        <!-- Hero Collocation vs NG Literal Trap -->
-        <div class="collocation-hero-box">
-          <div class="collocation-main-line">
-            <span class="native-ok-tag">⭕ ネイティブ表現</span>
-            <h2 id="prac-collocation-words" class="collocation-display">make a mistake</h2>
+        <div class="studio-visual-grid">
+          <div class="studio-text-col">
+            <!-- Hero Collocation vs NG Literal Trap -->
+            <div class="collocation-hero-box">
+              <div class="collocation-main-line">
+                <span class="native-ok-tag">⭕ ネイティブ表現</span>
+                <h2 id="prac-collocation-words" class="collocation-display">make a mistake</h2>
+              </div>
+
+              <div id="prac-ng-box" class="ng-trap-card">
+                <span class="ng-label">⚠️ 日本人に多いNG直訳ミス</span>
+                <strong id="prac-ng-text" class="ng-value">× do a mistake</strong>
+              </div>
+
+              <p id="prac-ja" class="collocation-ja">間違いをする・ミスをする</p>
+            </div>
+
+            <!-- Context Example Sentence with Word-Level Highlight -->
+            <div class="sentence-stage">
+              <div class="stage-label">📖 実戦ネイティブ例文（単語ハイライト同期）</div>
+              <p id="prac-sentence-words" class="sentence-en"></p>
+              <p id="prac-sentence-ja" class="sentence-ja"></p>
+              <div class="tip-callout">
+                <span class="tip-icon">💡 語感・リンキングのコツ:</span>
+                <span id="prac-tip"></span>
+              </div>
+            </div>
           </div>
 
-          <div id="prac-ng-box" class="ng-trap-card">
-            <span class="ng-label">⚠️ 日本人に多いNG直訳ミス</span>
-            <strong id="prac-ng-text" class="ng-value">× do a mistake</strong>
-          </div>
-
-          <p id="prac-ja" class="collocation-ja">間違いをする・ミスをする</p>
-        </div>
-
-        <!-- Context Example Sentence with Word-Level Highlight -->
-        <div class="sentence-stage">
-          <div class="stage-label">📖 実戦ネイティブ例文（単語ハイライト同期）</div>
-          <p id="prac-sentence-words" class="sentence-en"></p>
-          <p id="prac-sentence-ja" class="sentence-ja"></p>
-          <div class="tip-callout">
-            <span class="tip-icon">💡 語感・リンキングのコツ:</span>
-            <span id="prac-tip"></span>
-          </div>
+          <!-- Realistic DSLR Scene Photo -->
+          <figure id="prac-photo-box" class="studio-photo-box" hidden>
+            <img id="prac-scene-img" class="studio-scene-img" alt="コロケーション状況イメージ写真" />
+          </figure>
         </div>
 
         <!-- Audio Transport & Speed / Accent Bar -->
@@ -369,6 +379,11 @@
           <label class="field-inline">
             <span>印刷フォント:</span>
             <select id="print-font-select" class="ctrl-select"></select>
+          </label>
+
+          <label class="field-inline">
+            <input type="checkbox" id="print-include-photos" checked />
+            <span>暗記表に写真を含める</span>
           </label>
         </div>
 

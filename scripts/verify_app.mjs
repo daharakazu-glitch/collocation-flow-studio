@@ -13,6 +13,8 @@ const jsFiles = [
   'js/data/index.js',
   'js/storage.js',
   'js/audio-engine.js',
+  'js/photo-loader.js',
+  'js/collocation-hl.js',
   'js/ui-practice.js',
   'js/ui-library.js',
   'js/ui-mock.js',
@@ -75,4 +77,21 @@ if (fs.existsSync(manifestPath)) {
   console.log(`[OK] Verified all ${clipEntries.length} neural MP3 clips across us.pack, uk.pack, ja.pack!`);
 } else {
   console.log('[WAIT] audio/manifest.json not yet written (audio pack task still running).');
+}
+
+// 4. Verify packed photos if generated
+const photoManifestPath = path.join(ROOT, 'images/manifest.json');
+if (fs.existsSync(photoManifestPath)) {
+  const pm = JSON.parse(fs.readFileSync(photoManifestPath, 'utf8'));
+  const packBuf = fs.readFileSync(path.join(ROOT, 'images/photos.pack'));
+  const entries = Object.entries(pm.photos || {});
+  for (const [k, [offset, length]] of entries) {
+    if (offset < 0 || length < 500 || offset + length > packBuf.length) {
+      throw new Error(`Invalid photo slice for ${k}`);
+    }
+    if (packBuf[offset] !== 0xff || packBuf[offset + 1] !== 0xd8) {
+      throw new Error(`Invalid JPEG SOI marker on photo ${k}`);
+    }
+  }
+  console.log(`[OK] Verified ${entries.length} packed JPEG scene photos in images/photos.pack (${(packBuf.length / (1024 * 1024)).toFixed(2)} MB)!`);
 }

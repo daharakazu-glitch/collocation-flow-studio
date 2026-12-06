@@ -63,6 +63,7 @@ const DEFAULT_SETTINGS = {
   pauseSec: 2.0,
   hideEnglish: false,
   showNgTrap: true,
+  showScenePhoto: true,
   dailyGoal: 15,
   theme: 'light', // 'light' | 'dark'
   fontFamily: 'system',

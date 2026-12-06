@@ -5,6 +5,8 @@
 
 import { LEVELS_META, CATEGORIES_META } from './data/index.js';
 import { store, FONT_PRESETS } from './storage.js';
+import { photoLoader } from './photo-loader.js';
+import { renderSentenceWithUnderline } from './collocation-hl.js';
 
 function escapeHtml(str) {
   return String(str || '')
@@ -20,6 +22,7 @@ export class PrintBuilderView {
     this.printMode = 'test'; // 'test' | 'sheet'
     this.sheetTitle = 'Collocation Flow Studio — 厳選コロケーション演習シート';
     this.printFont = 'times';
+    this.includePhotos = true;
     this.filterLevel = 'all';
     this.filterCategory = 'all';
     this.filterStatus = 'all';
@@ -74,6 +77,11 @@ export class PrintBuilderView {
 
     document.getElementById('print-font-select')?.addEventListener('change', (e) => {
       this.printFont = e.target.value;
+      this.renderPreview();
+    });
+
+    document.getElementById('print-include-photos')?.addEventListener('change', (e) => {
+      this.includePhotos = e.target.checked;
       this.renderPreview();
     });
 
@@ -205,19 +213,25 @@ export class PrintBuilderView {
     });
 
     if (this.printMode === 'sheet') {
+      const showImgCol = this.includePhotos;
       const rowsHtml = pickedItems
         .map(
           (it, idx) => `
             <tr>
               <td class="col-chk">□ □ □</td>
               <td class="col-num">${idx + 1}</td>
+              ${
+                showImgCol
+                  ? `<td class="col-img"><img class="sheet-photo-thumb" data-sheet-photo="${it.id}" alt="" hidden /></td>`
+                  : ''
+              }
               <td class="col-phrase">
                 <strong>${escapeHtml(it.collocation)}</strong>
                 <div class="sheet-ng">NG: × ${escapeHtml(it.ngTrap)}</div>
               </td>
               <td class="col-ja">${escapeHtml(it.ja)}</td>
               <td class="col-ex">
-                <div>${escapeHtml(it.sentence)}</div>
+                <div>${renderSentenceWithUnderline(it)}</div>
                 <div class="sheet-ex-ja">${escapeHtml(it.sentenceJa)}</div>
               </td>
             </tr>
@@ -243,6 +257,7 @@ export class PrintBuilderView {
               <tr>
                 <th>3回反復</th>
                 <th>No.</th>
+                ${showImgCol ? '<th>状況イメージ</th>' : ''}
                 <th>⭕ ネイティブ表現 / ❌ NG直訳</th>
                 <th>日本語の意味</th>
                 <th>実戦例文・和訳</th>
@@ -252,6 +267,11 @@ export class PrintBuilderView {
           </table>
         </div>
       `;
+      if (showImgCol) {
+        preview.querySelectorAll('[data-sheet-photo]').forEach((img) => {
+          photoLoader.hydrateImageElement(img, Number(img.dataset.sheetPhoto));
+        });
+      }
       return;
     }
 
@@ -289,7 +309,7 @@ export class PrintBuilderView {
               — ⭕ <strong>${escapeHtml(it.collocation)}</strong>（${escapeHtml(it.ja)}）
               <span class="a4-ans-ng">［注意NG: × ${escapeHtml(it.ngTrap)}］</span>
             </div>
-            <div class="a4-ans-sent">${escapeHtml(it.sentence)} ／ ${escapeHtml(it.sentenceJa)}</div>
+            <div class="a4-ans-sent">${renderSentenceWithUnderline(it)} ／ ${escapeHtml(it.sentenceJa)}</div>
             <div class="a4-ans-tip">解説: ${escapeHtml(it.tip)}</div>
           </div>
         `

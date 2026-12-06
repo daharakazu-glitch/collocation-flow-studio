@@ -1,0 +1,842 @@
+[
+  {
+    "id": 1,
+    "imageName": "col_001",
+    "collocation": "make a mistake",
+    "sentence": "Everyone makes mistakes when learning a new skill, so don't worry.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a sunlit pottery studio, a smiling beginner student laughing good-naturedly at a slightly lopsided clay bowl on a spinning wheel while an encouraging instructor smiles beside them."
+  },
+  {
+    "id": 2,
+    "imageName": "col_002",
+    "collocation": "heavy rain",
+    "sentence": "The outdoor concert was canceled because of heavy rain.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: heavy rain pouring down onto an empty outdoor park concert stage with glistening wet folding chairs, puddles reflecting warm stage lights, and dark storm clouds overhead."
+  },
+  {
+    "id": 3,
+    "imageName": "col_003",
+    "collocation": "catch a cold",
+    "sentence": "Put on a warm coat so you don't catch a cold tonight.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: by a cozy home entryway door on a chilly misty night, a woman wrapping a thick warm wool coat and knit scarf around her shoulders before stepping outside."
+  },
+  {
+    "id": 4,
+    "imageName": "col_004",
+    "collocation": "take a break",
+    "sentence": "We've been working for three hours, so let's take a quick break.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a sunlit modern office lounge, two colleagues stepping away from their laptop desks to stretch comfortably and enjoy warm ceramic mugs of tea by a large window."
+  },
+  {
+    "id": 5,
+    "imageName": "col_005",
+    "collocation": "do the dishes",
+    "sentence": "Since you cooked dinner, I'll do the dishes tonight.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a warm home kitchen in the evening, a smiling man standing at a stainless-steel sink washing dinner plates with a soapy sponge under running water."
+  },
+  {
+    "id": 6,
+    "imageName": "col_006",
+    "collocation": "make a decision",
+    "sentence": "Take your time—you do not have to make a decision right now.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: at a sunlit wooden cafe table, a thoughtful young woman calmly comparing two different color fabric and interior design swatches laid side by side, chin resting lightly on her hand."
+  },
+  {
+    "id": 7,
+    "imageName": "col_007",
+    "collocation": "heavy traffic",
+    "sentence": "Sorry I am late—I got stuck in heavy traffic on the highway.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: dusk view from an overpass of a multi-lane urban highway packed bumper-to-bumper with cars in heavy traffic, glowing red taillights and headlights stretching into the distance."
+  },
+  {
+    "id": 8,
+    "imageName": "col_008",
+    "collocation": "keep in touch",
+    "sentence": "Even after you move to London, let's definitely keep in touch.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a bright train station concourse, two close friends with rolling suitcases smiling warmly and waving goodbye while holding their smartphones to stay connected."
+  },
+  {
+    "id": 9,
+    "imageName": "col_009",
+    "collocation": "pay attention",
+    "sentence": "Please pay close attention to the safety instructions before takeoff.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: inside a commercial airplane cabin before takeoff, attentive seated passengers looking forward at a uniformed flight attendant demonstrating seatbelt safety in the aisle."
+  },
+  {
+    "id": 10,
+    "imageName": "col_010",
+    "collocation": "save time",
+    "sentence": "Ordering groceries online helps us save a lot of time.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a bright home kitchen, a smiling woman unpacking a wooden delivery crate of fresh colorful vegetables and fruit onto a counter beside a tablet with a clean text-free interface."
+  },
+  {
+    "id": 11,
+    "imageName": "col_011",
+    "collocation": "miss a flight",
+    "sentence": "We almost missed our flight because the train was delayed.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a sunlit modern airport terminal, two travelers in smart casual attire hurrying briskly with carry-on rolling suitcases along the concourse toward a boarding area."
+  },
+  {
+    "id": 12,
+    "imageName": "col_012",
+    "collocation": "take a seat",
+    "sentence": "Please take a seat in the lobby, and Ms. Chen will be right with you.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a bright modern corporate reception lobby with indoor plants and stylish armchairs, a polite receptionist gesturing welcomingly toward a comfortable lounge seat for a visitor."
+  },
+  {
+    "id": 13,
+    "imageName": "col_013",
+    "collocation": "strong coffee",
+    "sentence": "I need a cup of strong coffee to wake up this morning.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: close-up on a sunlit wooden morning table as dark rich espresso coffee with golden crema pours into a ceramic cup beside roasted coffee beans."
+  },
+  {
+    "id": 14,
+    "imageName": "col_014",
+    "collocation": "make the bed",
+    "sentence": "Making my bed every morning helps me start the day feeling organized.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a bright airy bedroom in morning sunlight, a person neatly smoothing crisp white cotton bedding and plumping pillows to make the bed."
+  },
+  {
+    "id": 15,
+    "imageName": "col_015",
+    "collocation": "keep a promise",
+    "sentence": "You can trust Leo—he always keeps his promises.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: outdoors in a sunlit green park, two smiling friends making a warm trustworthy handshake with genuine expressions of mutual trust."
+  },
+  {
+    "id": 16,
+    "imageName": "col_016",
+    "collocation": "tell the truth",
+    "sentence": "To tell the truth, I completely forgot about the meeting.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a modern office corridor, an employee with an honest sheepish smile touching his forehead candidly while explaining forgetting a meeting to an understanding coworker."
+  },
+  {
+    "id": 17,
+    "imageName": "col_017",
+    "collocation": "make an appointment",
+    "sentence": "I'd like to make an appointment to see Dr. Bennett on Thursday.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: at a bright home desk, a woman speaking politely on a smartphone while holding a pen over an open paper weekly planner to schedule a clinic appointment."
+  },
+  {
+    "id": 18,
+    "imageName": "col_018",
+    "collocation": "have a good time",
+    "sentence": "Did you have a good time at your cousin’s wedding?",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: joyful outdoor garden wedding reception under warm string lights at twilight where well-dressed guests laugh and clink sparkling glasses in celebration."
+  },
+  {
+    "id": 19,
+    "imageName": "col_019",
+    "collocation": "fast food",
+    "sentence": "I try to avoid eating fast food on weekdays.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: on a wooden lunch counter in natural daylight, a sesame cheeseburger with french fries on a tray contrasted beside a fresh colorful green salad bowl."
+  },
+  {
+    "id": 20,
+    "imageName": "col_020",
+    "collocation": "quick shower",
+    "sentence": "Let me take a quick shower before we head out for dinner.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: modern clean glass-enclosed bathroom shower with warm water droplets spraying from a chrome rainfall showerhead, gentle steam, and a folded white cotton towel nearby."
+  },
+  {
+    "id": 21,
+    "imageName": "col_021",
+    "collocation": "take notes",
+    "sentence": "Feel free to take notes during the training presentation.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: over-the-shoulder shot in a bright seminar room of a participant writing neat notes with a pen in a spiral notebook while a presenter stands near blurred color charts in the background."
+  },
+  {
+    "id": 22,
+    "imageName": "col_022",
+    "collocation": "run out of",
+    "sentence": "We ran out of milk this morning, so could you pick some up?",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: at a sunny breakfast table, a person tilting a completely empty clear glass milk bottle over a bowl of dry cereal with a mildly surprised expression."
+  },
+  {
+    "id": 23,
+    "imageName": "col_023",
+    "collocation": "do someone a favor",
+    "sentence": "Could you do me a quick favor and hold the elevator door?",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: at a modern office elevator, a friendly woman inside smiling and pressing her hand against the open stainless-steel door to hold it for a colleague hurrying over with folders."
+  },
+  {
+    "id": 24,
+    "imageName": "col_024",
+    "collocation": "make money",
+    "sentence": "The new mobile app started making money within six months.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a modern creative studio, two smiling app developers celebrating quietly beside a desk monitor displaying a clean upward green line graph and a smartphone on a stand."
+  },
+  {
+    "id": 25,
+    "imageName": "col_025",
+    "collocation": "big mistake",
+    "sentence": "Leaving my umbrella at home today was a big mistake.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: on a rainy city sidewalk, a commuter in a blazer without an umbrella standing stuck under a narrow shop awning looking regretfully at heavy rain pouring onto the street."
+  },
+  {
+    "id": 26,
+    "imageName": "col_026",
+    "collocation": "fully booked",
+    "sentence": "That Italian restaurant is always fully booked on Friday nights.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: evening view into a warm cozy candlelit Italian restaurant where every single wooden table is filled with happy diners enjoying pasta dishes."
+  },
+  {
+    "id": 27,
+    "imageName": "col_027",
+    "collocation": "get dressed",
+    "sentence": "Give me five minutes to get dressed and I will be ready to go.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a sunlit tidy bedroom near an open oak wardrobe, a young man putting on a tailored charcoal blazer over a crisp white dress shirt before heading out."
+  },
+  {
+    "id": 28,
+    "imageName": "col_028",
+    "collocation": "make progress",
+    "sentence": "You have made great progress with your English pronunciation!",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: at a bright study table, an encouraging language coach wearing a light headset giving a warm smile and thumbs-up to a confident adult learner practicing pronunciation."
+  },
+  {
+    "id": 29,
+    "imageName": "col_029",
+    "collocation": "break a habit",
+    "sentence": "Checking my phone late at night is a hard habit to break.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a softly lit bedroom at night under warm bedside lamp light, a person deliberately placing a glowing smartphone face-down on a wooden nightstand beside an analog alarm clock."
+  },
+  {
+    "id": 30,
+    "imageName": "col_030",
+    "collocation": "high temperature",
+    "sentence": "Store this medicine in a cool place away from high temperatures.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: amber glass medicine bottles stored safely inside a cool shaded cabinet contrasted with bright hot summer sunbeams shining onto a window ledge in the background."
+  },
+  {
+    "id": 31,
+    "imageName": "col_031",
+    "collocation": "take a message",
+    "sentence": "Ms. Carter is on another line right now—may I take a message?",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: at a modern office reception desk, a courteous woman wearing a telephone headset speaking attentively and jotting down a caller message with a pen on a small notepad."
+  },
+  {
+    "id": 32,
+    "imageName": "col_032",
+    "collocation": "give advice",
+    "sentence": "My mentor gave me some really helpful advice before my interview.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a sunlit cafe, an experienced senior mentor offering warm supportive career advice while reviewing a portfolio folder with an attentive young job candidate in a suit."
+  },
+  {
+    "id": 33,
+    "imageName": "col_033",
+    "collocation": "catch a bus",
+    "sentence": "If we hurry, we can still catch the last bus home.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: on an evening city street under warm streetlights, two commuters jogging lightly along a sidewalk toward a modern city bus stopped at the curb with open glowing doors."
+  },
+  {
+    "id": 34,
+    "imageName": "col_034",
+    "collocation": "deeply sorry",
+    "sentence": "We are deeply sorry for any inconvenience caused by the delay.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: at a modern transit customer service counter, a uniformed staff member bowing slightly with a sincere apologetic expression toward an understanding traveler with luggage."
+  },
+  {
+    "id": 35,
+    "imageName": "col_035",
+    "collocation": "make noise",
+    "sentence": "Try not to make any noise—the baby just fell asleep.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a softly lit cozy nursery, a parent quietly tiptoeing across a rug with one finger gently raised to their lips while a baby sleeps peacefully in a wooden crib behind them."
+  },
+  {
+    "id": 36,
+    "imageName": "col_036",
+    "collocation": "attend a meeting",
+    "sentence": "Over forty staff members attended the town hall meeting online.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: over-the-shoulder view of a remote employee at a tidy desk looking at a widescreen monitor displaying a lively grid of dozens of smiling colleagues in an online town hall meeting."
+  },
+  {
+    "id": 37,
+    "imageName": "col_037",
+    "collocation": "wide variety",
+    "sentence": "The local market offers a wide variety of fresh organic fruit.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in morning sunlight at an outdoor farmers market stall overflowing with woven baskets of fresh organic strawberries, oranges, apples, grapes, peaches, and blueberries."
+  },
+  {
+    "id": 38,
+    "imageName": "col_038",
+    "collocation": "keep a secret",
+    "sentence": "Can you keep a secret? We're planning a surprise party for Mia!",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a living room decorated with colorful balloons and wrapped gift boxes, two smiling friends whispering conspiratorially together while preparing a surprise party."
+  },
+  {
+    "id": 39,
+    "imageName": "col_039",
+    "collocation": "take a look",
+    "sentence": "Could you take a look at this slide and tell me what you think?",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a bright office, two coworkers leaning over an open laptop on a wooden desk, one pointing casually at a clean colorful pie-and-bar chart graphic on screen."
+  },
+  {
+    "id": 40,
+    "imageName": "col_040",
+    "collocation": "do research",
+    "sentence": "Always do some research on the company before a job interview.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a quiet sunlit study room, a focused job seeker in smart casual attire researching on a laptop with neatly arranged notebooks and a highlighter pen before an interview."
+  },
+  {
+    "id": 41,
+    "imageName": "col_041",
+    "collocation": "meet a deadline",
+    "sentence": "Everyone worked together to meet the tight Friday deadline.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a vibrant modern office on late Friday afternoon, an energetic team gathered around laptops exchanging high-fives as they finish a project right on time."
+  },
+  {
+    "id": 42,
+    "imageName": "col_042",
+    "collocation": "reach an agreement",
+    "sentence": "After three hours of talks, both sides finally reached an agreement.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: across a sleek glass conference room table after a long negotiation, two business delegations smiling with relief and shaking hands warmly over closed folders."
+  },
+  {
+    "id": 43,
+    "imageName": "col_043",
+    "collocation": "strike a balance",
+    "sentence": "It is important to strike a healthy balance between work and rest.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: split lifestyle composition of a calm professional closing a laptop on a tidy desk by a sunlit window and picking up a yoga mat and water bottle for peaceful evening rest."
+  },
+  {
+    "id": 44,
+    "imageName": "col_044",
+    "collocation": "make sense",
+    "sentence": "Consolidating the two shipments makes complete financial sense.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a logistics office, two operations managers nodding in agreement as they combine two small half-empty shipping boxes into one neatly packed parcel beside a calculator."
+  },
+  {
+    "id": 45,
+    "imageName": "col_045",
+    "collocation": "take into account",
+    "sentence": "Our budget forecast takes seasonal sales fluctuations into account.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: at an executive desk, a financial analyst reviewing a tablet displaying a four-season wave line chart alongside autumn leaves and summer sun weather icons."
+  },
+  {
+    "id": 46,
+    "imageName": "col_046",
+    "collocation": "highly likely",
+    "sentence": "It is highly likely that interest rates will remain steady this quarter.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a calm financial newsroom studio, an economist in a blazer gesturing steadily beside a large wall screen showing a flat horizontal interest-rate line graph."
+  },
+  {
+    "id": 47,
+    "imageName": "col_047",
+    "collocation": "tight schedule",
+    "sentence": "We are working on a tight schedule, so every hour counts.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: a focused project manager in a busy studio glancing at a wristwatch while walking briskly with a tablet past a wall timeline covered in neat color-coded sticky notes."
+  },
+  {
+    "id": 48,
+    "imageName": "col_048",
+    "collocation": "raise awareness",
+    "sentence": "The campaign aims to raise public awareness of plastic waste.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: at a sunny coastal park community booth, smiling volunteers holding reusable cloth tote bags and glass water bottles beside a clean display about ocean plastic reduction."
+  },
+  {
+    "id": 49,
+    "imageName": "col_049",
+    "collocation": "conduct a survey",
+    "sentence": "We conducted an online survey of two thousand commuters last month.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: commuters at a bright train platform smiling while tapping star-rating icons on their smartphones, paired with an analyst viewing colorful survey bar charts on a laptop."
+  },
+  {
+    "id": 50,
+    "imageName": "col_050",
+    "collocation": "sharp increase",
+    "sentence": "There has been a sharp increase in demand for electric bicycles.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: outside an urban bike shop in daylight, sleek modern electric bicycles lined up in the foreground with happy riders cycling past and a sharp upward sales chart on a tablet."
+  },
+  {
+    "id": 51,
+    "imageName": "col_051",
+    "collocation": "break the ice",
+    "sentence": "The facilitator told a funny travel story to break the ice.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: at the start of a workshop in a bright meeting room, a lively facilitator telling an expressive funny travel story with hand gestures as seated newcomers burst into relaxed laughter."
+  },
+  {
+    "id": 52,
+    "imageName": "col_052",
+    "collocation": "bear in mind",
+    "sentence": "Please bear in mind that museum admission closes thirty minutes early.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: inside a sunlit art museum atrium, visitors checking their watches calmly near velvet entry ropes as soft afternoon light streams across marble floors before closing time."
+  },
+  {
+    "id": 53,
+    "imageName": "col_053",
+    "collocation": "play a vital role",
+    "sentence": "Bees play a vital role in pollinating agricultural crops.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: macro nature documentary shot of a honeybee covered in golden pollen landing gently on a bright orchard blossom in a sunlit green farm field."
+  },
+  {
+    "id": 54,
+    "imageName": "col_054",
+    "collocation": "highly recommend",
+    "sentence": "I highly recommend booking seats in advance for the weekend show.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: two friends chatting over coffee as one enthusiastically shows smartphone photos of a glowing theater stage and points to seats on a digital seating map."
+  },
+  {
+    "id": 55,
+    "imageName": "col_055",
+    "collocation": "launch a campaign",
+    "sentence": "Our marketing team will launch a nationwide campaign in April.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: energetic marketing team standing in a creative studio around a large map pinned with colorful markers across regions, launching a nationwide campaign together."
+  },
+  {
+    "id": 56,
+    "imageName": "col_056",
+    "collocation": "lose track of",
+    "sentence": "The novel was so gripping that I completely lost track of time.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a cozy armchair by a window transitioning from afternoon to dusk, a reader completely absorbed in a hardcover novel while a wall clock shows hours have flown by."
+  },
+  {
+    "id": 57,
+    "imageName": "col_057",
+    "collocation": "close a deal",
+    "sentence": "It took six months, but Elena finally closed the deal with the retailer.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a sunlit corner office overlooking a city skyline, a businesswoman Elena smiling warmly and shaking hands across a wooden table with a retail executive over signed folders."
+  },
+  {
+    "id": 58,
+    "imageName": "col_058",
+    "collocation": "take advantage of",
+    "sentence": "Be sure to take advantage of our free hotel shuttle service.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: travelers with carry-on bags smiling as a courteous driver welcomes them aboard a clean complimentary hotel shuttle van parked outside a modern hotel entrance."
+  },
+  {
+    "id": 59,
+    "imageName": "col_059",
+    "collocation": "narrowly miss",
+    "sentence": "Our team narrowly missed qualifying for the championship final.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: on an outdoor athletics track or soccer pitch at sunset, teammates embracing supportively on the sidelines after a close exciting match, proud despite narrowly missing victory."
+  },
+  {
+    "id": 60,
+    "imageName": "col_060",
+    "collocation": "valid reason",
+    "sentence": "Absences are excused only if students provide a valid reason.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a bright university administration office, a student politely handing an official stamped medical clinic envelope to an understanding advisor at a desk."
+  },
+  {
+    "id": 61,
+    "imageName": "col_061",
+    "collocation": "meet expectations",
+    "sentence": "The upgraded camera sensor exceeded customer expectations.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: a photographer outdoors at golden hour looking delightedly at a remarkably crisp vibrant landscape preview on the back screen of a new mirrorless digital camera."
+  },
+  {
+    "id": 62,
+    "imageName": "col_062",
+    "collocation": "make an effort",
+    "sentence": "Let’s make a conscious effort to reduce paper waste in the office.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a modern eco-conscious office, coworkers placing used paper sheets neatly into a recycling bin while reviewing documents paperlessly on tablets."
+  },
+  {
+    "id": 63,
+    "imageName": "col_063",
+    "collocation": "closely monitor",
+    "sentence": "Engineers are closely monitoring server traffic after the update.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: inside a sleek network operations room, two software engineers closely watching live colorful server traffic waveform graphs across dual ultrawide monitors."
+  },
+  {
+    "id": 64,
+    "imageName": "col_064",
+    "collocation": "jump to conclusions",
+    "sentence": "Let's wait until we have all the facts instead of jumping to conclusions.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: around a bright meeting table, a calm team leader raising a gentle open palm to pause a hasty debate while pointing thoughtfully toward unexamined data charts."
+  },
+  {
+    "id": 65,
+    "imageName": "col_065",
+    "collocation": "issue a refund",
+    "sentence": "Once we receive the returned item, we will issue a full refund.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: at a boutique customer service counter, a friendly clerk scanning a neatly returned boxed item and tapping a card terminal to process a smooth refund for a smiling customer."
+  },
+  {
+    "id": 66,
+    "imageName": "col_066",
+    "collocation": "rough estimate",
+    "sentence": "Could you give me a rough estimate of the repair cost?",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a clean auto repair garage, a friendly mechanic holding a clipboard and calculator while gesturing over an open car hood to explain an approximate repair estimate to a car owner."
+  },
+  {
+    "id": 67,
+    "imageName": "col_067",
+    "collocation": "draw attention to",
+    "sentence": "The report drew attention to the shortage of rural bus routes.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: at a rural countryside bus stop surrounded by empty fields, a local journalist photographing a quiet country road for an infrastructure report."
+  },
+  {
+    "id": 68,
+    "imageName": "col_068",
+    "collocation": "place an order",
+    "sentence": "If you place your order before 2 P.M., it ships the same day.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in an e-commerce fulfillment warehouse at midday, a worker sealing a brown shipping box on a conveyor belt beside a wall clock set just before two o clock."
+  },
+  {
+    "id": 69,
+    "imageName": "col_069",
+    "collocation": "gain experience",
+    "sentence": "Internships allow students to gain hands-on industry experience.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a high-tech engineering lab, a university intern wearing safety glasses assembling a robotics prototype hands-on alongside a guiding senior engineer."
+  },
+  {
+    "id": 70,
+    "imageName": "col_070",
+    "collocation": "fully aware",
+    "sentence": "Management is fully aware of the staffing shortage in customer support.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in an executive boardroom overlooking a busy customer support floor through glass walls, directors nodding seriously while reviewing staffing charts together."
+  },
+  {
+    "id": 71,
+    "imageName": "col_071",
+    "collocation": "change one’s mind",
+    "sentence": "Let me know by noon if you change your mind about joining us.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: on a sunny cafe patio with an extra empty chair at the table, a young woman smiling and texting a friend an open invitation on her smartphone around midday."
+  },
+  {
+    "id": 72,
+    "imageName": "col_072",
+    "collocation": "cover expenses",
+    "sentence": "The company will cover all travel and hotel expenses for speakers.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: a guest conference speaker at a hotel reception desk smiling as corporate event organizers handle the hotel check-in and travel receipts seamlessly."
+  },
+  {
+    "id": 73,
+    "imageName": "col_073",
+    "collocation": "valuable insights",
+    "sentence": "Customer interviews provided valuable insights into user behavior.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a bright UX research studio, a product designer interviewing an everyday customer testing a tablet app while taking insightful notes with a stylus."
+  },
+  {
+    "id": 74,
+    "imageName": "col_074",
+    "collocation": "set a goal",
+    "sentence": "Setting realistic weekly goals keeps your motivation steady.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: close-up of a tidy wooden desk on Monday morning where a person checks off neat weekly milestone boxes in a clean minimalist planner beside a cup of tea."
+  },
+  {
+    "id": 75,
+    "imageName": "col_075",
+    "collocation": "draw a conclusion",
+    "sentence": "It is too early to draw any firm conclusions from this small study.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a bright laboratory, two scientists examining a small tray of plant samples under a microscope with thoughtful cautious expressions, refraining from early conclusions."
+  },
+  {
+    "id": 76,
+    "imageName": "col_076",
+    "collocation": "run a business",
+    "sentence": "Running a small café requires far more planning than people think.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: early morning inside an independent neighborhood cafe before opening, the owner carefully checking espresso bean inventory and financial notebooks behind the counter."
+  },
+  {
+    "id": 77,
+    "imageName": "col_077",
+    "collocation": "badly damaged",
+    "sentence": "Several coastal roads were badly damaged during last week’s typhoon.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: daylight documentary view of a scenic coastal road after a storm with cracked asphalt segments, washed-up driftwood, and orange safety cones along the seawall."
+  },
+  {
+    "id": 78,
+    "imageName": "col_078",
+    "collocation": "spare the time",
+    "sentence": "Could you spare ten minutes this afternoon to review my draft?",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a sunlit office, a polite junior colleague holding a tablet draft standing beside a busy senior editor desk, asking for ten minutes of feedback."
+  },
+  {
+    "id": 79,
+    "imageName": "col_079",
+    "collocation": "steady growth",
+    "sentence": "The firm has recorded steady growth in overseas subscriptions.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a modern international office, analysts smiling at a large screen showing a smooth steady upward staircase bar chart overlaid on a subtle world map graphic."
+  },
+  {
+    "id": 80,
+    "imageName": "col_080",
+    "collocation": "take responsibility",
+    "sentence": "A good team leader takes full responsibility when things go wrong.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a serious project meeting, a composed team leader standing calmly at the head of the table with hand over chest, taking full ownership while supporting their team."
+  },
+  {
+    "id": 81,
+    "imageName": "col_081",
+    "collocation": "pose a threat",
+    "sentence": "Rising sea temperatures pose a serious threat to coral reefs.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: underwater marine documentary photograph showing half of a shallow ocean coral reef vibrant with colorful fish and the adjacent half bleached pale under warm sun rays."
+  },
+  {
+    "id": 82,
+    "imageName": "col_082",
+    "collocation": "fierce competition",
+    "sentence": "Small bookstores face fierce competition from online retailers.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: warm cozy independent neighborhood bookstore interior with wooden bookshelves seen beside a delivery van stacked with brown online-shopping parcels outside the window."
+  },
+  {
+    "id": 83,
+    "imageName": "col_083",
+    "collocation": "unanimous decision",
+    "sentence": "The committee reached a unanimous decision to fund the scholarship.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: around an academic foundation boardroom table, every single committee member raising their hand simultaneously in unanimous agreement with warm smiles."
+  },
+  {
+    "id": 84,
+    "imageName": "col_084",
+    "collocation": "alleviate pain",
+    "sentence": "Gentle stretching exercises can help alleviate lower back pain.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a bright sunlit living room on a cushioned mat, a person doing a gentle seated lower-back stretch with a relaxed relieved expression alongside a physical therapist."
+  },
+  {
+    "id": 85,
+    "imageName": "col_085",
+    "collocation": "shed light on",
+    "sentence": "Newly discovered letters shed light on the composer’s early years.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: on an antique library table under a warm brass desk lamp, a historian wearing white cotton gloves carefully examining newly found vintage handwritten letters beside sheet music."
+  },
+  {
+    "id": 86,
+    "imageName": "col_086",
+    "collocation": "mitigate risks",
+    "sentence": "Holding cash reserves helps firms mitigate financial risks during downturns.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: cinematic conceptual business photo of a solid glass jar or vault reserve beside a calm executive reviewing balanced financial charts while rain falls outside the office window."
+  },
+  {
+    "id": 87,
+    "imageName": "col_087",
+    "collocation": "bridge the gap",
+    "sentence": "Mentorship programs help bridge the gap between theory and practice.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: on a university campus courtyard, an experienced industry mentor and an eager student walking across an architectural footbridge together while discussing a laptop blueprint."
+  },
+  {
+    "id": 88,
+    "imageName": "col_088",
+    "collocation": "stark contrast",
+    "sentence": "The quiet village stood in stark contrast to the bustling capital.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: scenic wide aerial-style landscape showing a peaceful quiet traditional countryside village nestled in green hills with a distant gleaming skyscraper skyline on the horizon."
+  },
+  {
+    "id": 89,
+    "imageName": "col_089",
+    "collocation": "curb inflation",
+    "sentence": "The central bank raised interest rates in an effort to curb inflation.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: imposing neoclassical central bank building facade in crisp morning light with subtle financial chart reflections in a modern glass foreground."
+  },
+  {
+    "id": 90,
+    "imageName": "col_090",
+    "collocation": "overwhelming majority",
+    "sentence": "An overwhelming majority of residents voted in favor of the park project.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: at a bright neighborhood town hall meeting, a sea of smiling local residents raising green voting cards together in overwhelming support of a community park model."
+  },
+  {
+    "id": 91,
+    "imageName": "col_091",
+    "collocation": "utterly exhausted",
+    "sentence": "After the twelve-hour flight and customs queue, we were utterly exhausted.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in an international airport arrivals hall, two travelers sitting on a bench surrounded by heavy suitcases looking utterly exhausted and rubbing their eyes after a long-haul flight."
+  },
+  {
+    "id": 92,
+    "imageName": "col_092",
+    "collocation": "exert influence",
+    "sentence": "Social media algorithms exert considerable influence on consumer trends.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a stylish retail street, young shoppers looking at vibrant visual feeds on their smartphones that mirror the colorful fashion displays in shop windows around them."
+  },
+  {
+    "id": 93,
+    "imageName": "col_093",
+    "collocation": "comply with regulations",
+    "sentence": "All food importers must strictly comply with national labeling regulations.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: inside a clean food import warehouse, a quality inspector in a white coat with a digital scanner carefully checking compliance seals on stacked wooden crates of produce."
+  },
+  {
+    "id": 94,
+    "imageName": "col_094",
+    "collocation": "spark a debate",
+    "sentence": "The mayor’s congestion tax proposal sparked a heated debate.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: inside a municipal council chamber, passionate speakers on opposite sides gesturing animatedly at podiums during a lively public debate over urban traffic policy."
+  },
+  {
+    "id": 95,
+    "imageName": "col_095",
+    "collocation": "viable alternative",
+    "sentence": "Hydrogen fuel cells offer a viable alternative for heavy-duty trucks.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: modern clean-energy highway rest station where a sleek heavy-duty semi-truck refuels at a futuristic clean hydrogen dispenser against a clear blue sky."
+  },
+  {
+    "id": 96,
+    "imageName": "col_096",
+    "collocation": "acutely aware",
+    "sentence": "Hospital directors are acutely aware of the nursing shortage.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a bright hospital corridor, two senior hospital directors in suits and white coats conversing seriously while walking past busy nursing stations."
+  },
+  {
+    "id": 97,
+    "imageName": "col_097",
+    "collocation": "forge a partnership",
+    "sentence": "The two biotech startups forged a strategic partnership last autumn.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: inside a gleaming biotechnology lab atrium, two startup founders in lab coats and blazers shaking hands firmly to seal a strategic research partnership."
+  },
+  {
+    "id": 98,
+    "imageName": "col_098",
+    "collocation": "undergo a transformation",
+    "sentence": "The harbor district has undergone a dramatic transformation over the decade.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: waterfront harbor district bathed in golden sunset light where historic brick warehouses have been beautifully transformed into modern glass promenades, cafes, and parks."
+  },
+  {
+    "id": 99,
+    "imageName": "col_099",
+    "collocation": "harbor doubts",
+    "sentence": "Several board members still harbor doubts about the overseas acquisition.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a high-rise corporate boardroom, two skeptical board members leaning back with furrowed brows and crossed arms while looking thoughtfully at a world map projection."
+  },
+  {
+    "id": 100,
+    "imageName": "col_100",
+    "collocation": "daunting task",
+    "sentence": "Migrating ten years of customer records seemed like a daunting task.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: an IT specialist standing before towering archive shelves stacked ceiling-high with hundreds of file binders beside a single sleek laptop ready for data migration."
+  },
+  {
+    "id": 101,
+    "imageName": "col_101",
+    "collocation": "allocate resources",
+    "sentence": "We need to allocate more resources to cybersecurity training.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a modern corporate cybersecurity center, executives moving budget tokens and team icons toward a glowing digital shield display on an interactive table."
+  },
+  {
+    "id": 102,
+    "imageName": "col_102",
+    "collocation": "vitally important",
+    "sentence": "Early detection is vitally important in treating cardiovascular disease.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a bright cardiology clinic, a compassionate doctor showing a clear healthy heart waveform on a clean tablet screen to a relieved middle-aged patient."
+  },
+  {
+    "id": 103,
+    "imageName": "col_103",
+    "collocation": "stem from",
+    "sentence": "Many communication errors stem from unspoken assumptions.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: two colleagues sitting across a desk looking puzzled in different directions at two different color sketches of the same chair, illustrating unspoken assumptions."
+  },
+  {
+    "id": 104,
+    "imageName": "col_104",
+    "collocation": "terminate a contract",
+    "sentence": "Either party may terminate the contract with thirty days’ written notice.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: close-up on a mahogany conference table of two executives formally reviewing a paper contract with a fountain pen beside a sleek desk calendar spanning thirty days."
+  },
+  {
+    "id": 105,
+    "imageName": "col_105",
+    "collocation": "concerted effort",
+    "sentence": "Reducing urban smog will require a concerted effort by industry and government.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: city policymakers in suits and environmental engineers in hardhats standing side by side on a rooftop overlooking a clearing city skyline with clean wind turbines in the distance."
+  },
+  {
+    "id": 106,
+    "imageName": "col_106",
+    "collocation": "take a toll on",
+    "sentence": "Months of night shifts began to take a heavy toll on his health.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: at 3 A.M. under cool fluorescent office lighting, a tired night-shift worker rubbing his temples beside multiple empty coffee cups and glowing monitors."
+  },
+  {
+    "id": 107,
+    "imageName": "col_107",
+    "collocation": "reap the benefits",
+    "sentence": "Firms that invested early in automation are now reaping the benefits.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: inside a clean modern automated factory, a smiling operations director watching smooth robotic arms assemble products effortlessly along a bright production line."
+  },
+  {
+    "id": 108,
+    "imageName": "col_108",
+    "collocation": "bitterly disappointed",
+    "sentence": "Fans were bitterly disappointed when the championship match was postponed.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: outside a rain-soaked sports stadium with closed gates, disappointed fans wearing team scarves looking down in dismay as rain falls on the empty plaza."
+  },
+  {
+    "id": 109,
+    "imageName": "col_109",
+    "collocation": "gain traction",
+    "sentence": "The four-day workweek proposal is steadily gaining traction among tech firms.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a bright sunlit tech office on a Thursday afternoon, happy employees packing up backpacks cheerfully for a long weekend while productivity charts trend upward."
+  },
+  {
+    "id": 110,
+    "imageName": "col_110",
+    "collocation": "strike a chord",
+    "sentence": "Her speech on work-life balance struck a chord with young parents.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a warm community auditorium, a relatable woman speaker on stage speaking from the heart while young parents in the audience nod with deeply moved empathetic smiles."
+  },
+  {
+    "id": 111,
+    "imageName": "col_111",
+    "collocation": "stringent regulations",
+    "sentence": "Medical device makers must meet stringent safety regulations.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: inside a sterile ultra-clean medical device laboratory, technicians in protective gear testing precision surgical instruments under bright inspection lights."
+  },
+  {
+    "id": 112,
+    "imageName": "col_112",
+    "collocation": "boost morale",
+    "sentence": "Flexible summer hours helped boost employee morale across the company.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a sunny open-plan office on a summer afternoon, cheerful employees smiling, chatting energetically, and collaborating happily in a bright relaxed atmosphere."
+  },
+  {
+    "id": 113,
+    "imageName": "col_113",
+    "collocation": "warrant attention",
+    "sentence": "The sudden dip in repeat orders warrants immediate attention.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: an e-commerce manager leaning forward attentively at a desk monitor, pointing with concern at a sudden sharp downward dip at the end of a blue order line graph."
+  },
+  {
+    "id": 114,
+    "imageName": "col_114",
+    "collocation": "readily available",
+    "sentence": "Replacement filters are readily available at most hardware stores.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: inside a well-organized neighborhood hardware store, neatly stocked shelves filled with plenty of clean white air and water replacement filters within easy reach."
+  },
+  {
+    "id": 115,
+    "imageName": "col_115",
+    "collocation": "weather the storm",
+    "sentence": "Strong customer loyalty helped the hotel weather the economic downturn.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: a welcoming boutique hotel glowing warmly with guests inside its lobby while dramatic dark storm clouds begin parting to reveal golden sunlight overhead."
+  },
+  {
+    "id": 116,
+    "imageName": "col_116",
+    "collocation": "pivotal role",
+    "sentence": "Dr. Tanaka played a pivotal role in negotiating the research grant.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a university research conference room, a respected female scientist Dr. Tanaka standing centrally as international researchers gather around her in collaborative agreement."
+  },
+  {
+    "id": 117,
+    "imageName": "col_117",
+    "collocation": "foot the bill",
+    "sentence": "My parents generously offered to foot the bill for our rehearsal dinner.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: at an elegant candlelit restaurant rehearsal dinner table, smiling older parents warmly reaching out to pick up the leather bill folder for a grateful young couple."
+  },
+  {
+    "id": 118,
+    "imageName": "col_118",
+    "collocation": "cast doubt on",
+    "sentence": "Recent clinical trials have cast doubt on the supplement’s effectiveness.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a clinical research laboratory, two medical researchers examining test vials and statistical scatter plots on a monitor with questioning skeptical expressions."
+  },
+  {
+    "id": 119,
+    "imageName": "col_119",
+    "collocation": "streamline operations",
+    "sentence": "Automating invoice approvals helped us streamline back-office operations.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: clean minimalist back-office desk where a single sleek tablet with green checkmarks replaces a neat small stack of old paper invoices, calm efficient workflow."
+  },
+  {
+    "id": 120,
+    "imageName": "col_120",
+    "collocation": "pleasant surprise",
+    "sentence": "Seeing my old college roommate at the conference was a pleasant surprise.",
+    "prompt": "Realistic candid DSLR documentary photograph in natural lighting, 16:9 widescreen, sharp focus, authentic photography style, strictly no text overlays, no readable words or letters, no watermarks: in a bustling convention center lobby, two former college roommates dressed in conference badges recognizing each other and breaking into joyful surprised smiles before hugging."
+  }
+]

@@ -3,6 +3,8 @@
 import { LEVELS_META, CATEGORIES_META, getCategoryMeta } from './data/index.js';
 import { store } from './storage.js';
 import { audioEngine } from './audio-engine.js';
+import { photoLoader } from './photo-loader.js';
+import { renderSentenceWithUnderline } from './collocation-hl.js';
 
 function escapeHtml(str) {
   return String(str || '')
@@ -170,6 +172,13 @@ export class LibraryView {
         const st = stMap[p.status] || stMap.new;
         return `
           <article class="lib-card" data-cid="${it.id}">
+            ${
+              !it.isCustom && settings.showScenePhoto !== false
+                ? `<div class="lib-photo-wrap" data-lib-photowrap="${it.id}" hidden>
+                    <img class="lib-scene-img" data-lib-photo="${it.id}" alt="" loading="lazy" />
+                  </div>`
+                : ''
+            }
             <div class="lib-card-top">
               <div class="lib-badges">
                 <span class="id-chip">#${String(it.id).padStart(3, '0')}</span>
@@ -200,7 +209,7 @@ export class LibraryView {
             <p class="lib-ja">${escapeHtml(it.ja)}</p>
 
             <div class="lib-example-box">
-              <p class="lib-sent-en">${escapeHtml(it.sentence)}</p>
+              <p class="lib-sent-en">${renderSentenceWithUnderline(it)}</p>
               <p class="lib-sent-ja">${escapeHtml(it.sentenceJa)}</p>
             </div>
 
@@ -216,6 +225,12 @@ export class LibraryView {
         `;
       })
       .join('');
+
+    grid.querySelectorAll('[data-lib-photo]').forEach((img) => {
+      const id = Number(img.dataset.libPhoto);
+      const wrap = img.closest('[data-lib-photowrap]');
+      photoLoader.hydrateImageElement(img, id, wrap);
+    });
 
     grid.querySelectorAll('[data-lib-play]').forEach((btn) => {
       btn.addEventListener('click', async () => {

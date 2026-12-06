@@ -6,6 +6,8 @@
 import { LEVELS_META, CATEGORIES_META, getCategoryMeta } from './data/index.js';
 import { store } from './storage.js';
 import { audioEngine, voiceRecorder, tokenizeWords } from './audio-engine.js';
+import { photoLoader } from './photo-loader.js';
+import { renderKaraokeSentenceHtml } from './collocation-hl.js';
 
 function escapeHtml(str) {
   return String(str || '')
@@ -249,6 +251,12 @@ export class PracticeStudio {
     document.getElementById('btn-prac-toggle-ng')?.addEventListener('click', () => {
       const s = store.getSettings();
       store.updateSettings({ showNgTrap: !s.showNgTrap });
+      this.render();
+    });
+
+    document.getElementById('btn-prac-toggle-photo')?.addEventListener('click', () => {
+      const s = store.getSettings();
+      store.updateSettings({ showScenePhoto: !s.showScenePhoto });
       this.render();
     });
 
@@ -989,6 +997,10 @@ export class PracticeStudio {
     if (btnNg) {
       btnNg.classList.toggle('active', Boolean(settings.showNgTrap));
     }
+    const btnPhoto = document.getElementById('btn-prac-toggle-photo');
+    if (btnPhoto) {
+      btnPhoto.classList.toggle('active', settings.showScenePhoto !== false);
+    }
 
     // Custom queue banner
     const queueBanner = document.getElementById('prac-queue-banner');
@@ -1056,22 +1068,20 @@ export class PracticeStudio {
     const jaEl = document.getElementById('prac-ja');
     if (jaEl) jaEl.textContent = item.ja;
 
+    // Hydrate realistic scene photograph if enabled & available
+    const photoBox = document.getElementById('prac-photo-box');
+    const photoImg = document.getElementById('prac-scene-img');
+    if (photoBox && photoImg) {
+      if (settings.showScenePhoto === false || item.isCustom) {
+        photoBox.hidden = true;
+      } else {
+        photoLoader.hydrateImageElement(photoImg, item.id, photoBox);
+      }
+    }
+
     const sentEl = document.getElementById('prac-sentence-words');
     if (sentEl) {
-      const colWordsNorm = new Set(
-        tokenizeWords(item.collocation)
-          .map((w) => w.toLowerCase().replace(/[^a-z']/g, ''))
-          .filter((w) => w.length >= 3 || ['do', 'go', 'on', 'in', 'at', 'by', 'to'].includes(w))
-      );
-      sentEl.innerHTML = tokenizeWords(item.sentence)
-        .map((w, i) => {
-          const stem = w.toLowerCase().replace(/[^a-z']/g, '');
-          const isKey = [...colWordsNorm].some(
-            (cw) => cw.length >= 3 && (stem === cw || (cw.length >= 4 && stem.startsWith(cw.slice(0, 4))))
-          );
-          return `<span class="w-tok${isKey ? ' key-col' : ''}" data-widx="${i}">${escapeHtml(w)}</span>`;
-        })
-        .join(' ');
+      sentEl.innerHTML = renderKaraokeSentenceHtml(item);
       sentEl.onclick = () => {
         if (settings.hideEnglish || settings.practiceMode === 'output') {
           this.tempRevealEnglish = !this.tempRevealEnglish;
