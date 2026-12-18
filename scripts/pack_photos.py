@@ -15,6 +15,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 DEFAULT_ARTIFACT_DIRS = [
     Path("/Users/kazuyukiharada/.gemini/antigravity/brain/d27a63c8-c054-413e-b86d-22a4032e3171"),
     Path("/Users/kazuyukiharada/.gemini/antigravity/brain/21655d1f-cd4f-483c-8759-deaa3ffdf189"),
+    Path("/Users/kazuyukiharada/.gemini/antigravity/brain/aa3d1e31-b143-467b-bbf4-af9a870539d6"),
 ]
 IMAGES_DIR = BASE_DIR / "images"
 TMP_DIR = BASE_DIR / "scripts" / "_tmp_photos"
