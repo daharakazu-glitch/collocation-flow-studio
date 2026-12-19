@@ -1602,8 +1602,39 @@ kbd {
   font-size: 0.86rem;
   font-weight: 600;
 }
-.field-inline input {
+.field-inline input[type="text"] {
   min-width: 260px;
+}
+
+.print-write-options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.05rem;
+  padding: 0.6rem 0.85rem;
+  margin-bottom: 0.85rem;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+}
+.print-write-options[hidden],
+.field-inline[hidden] {
+  display: none !important;
+}
+.write-opt-badge {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--indigo);
+  background: var(--indigo-soft);
+  padding: 0.18rem 0.55rem;
+  border-radius: 999px;
+}
+.print-write-options code {
+  font-size: 0.8rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-col);
+  border-radius: 4px;
+  padding: 0.05rem 0.32rem;
 }
 .print-filter-bar {
   display: flex;
@@ -1661,6 +1692,7 @@ kbd {
 }
 
 .a4-page {
+  color-scheme: only light;
   background: #ffffff;
   color: #111827;
   border: 1px solid #cbd5e1;
@@ -1732,6 +1764,109 @@ kbd {
   gap: 0.4rem;
   padding-left: 1.2rem;
   font-size: 0.9rem;
+}
+
+/* Handwritten Parentheses Fill-in-the-Blank Sheet ('write' mode) */
+.a4-write-inst {
+  margin: 0 0 0.85rem;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.a4-wordbank-box {
+  border: 1px solid #6b7280;
+  border-radius: 6px;
+  padding: 0.6rem 0.85rem;
+  margin-bottom: 1rem;
+  background: #f9fafb;
+  break-inside: avoid;
+}
+.a4-wb-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.85rem;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #111827;
+}
+.a4-wb-item small {
+  font-weight: 600;
+  color: #4b5563;
+}
+
+.a4-write-ansgrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 0.55rem 0.85rem;
+  font-size: 0.86rem;
+}
+.a4-write-ansgrid.is-phrase {
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+}
+.a4-write-anscell {
+  display: flex;
+  align-items: baseline;
+  gap: 0.25rem;
+}
+.a4-ansbox-lines {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  flex: 1;
+}
+.a4-ansbox-blank {
+  display: inline-flex;
+  align-items: baseline;
+  font-weight: 700;
+  color: #111827;
+}
+.a4-ansbox-blank .a4-write-line {
+  min-width: 6.4em;
+}
+
+.a4-write-block {
+  margin-bottom: 1.05rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px dotted #d1d5db;
+  break-inside: avoid;
+}
+.a4-write-ja {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  font-size: 0.84rem;
+  color: #374151;
+  margin-bottom: 0.28rem;
+}
+.a4-q-check {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+.a4-write-stem {
+  margin: 0;
+  padding-left: 1.45rem;
+  font-size: 1.02rem;
+  line-height: 2.35;
+  color: #111827;
+}
+.a4-write-blank {
+  display: inline-flex;
+  align-items: baseline;
+  white-space: nowrap;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0.12em;
+}
+.a4-write-line {
+  display: inline-block;
+  min-width: var(--blank-w, 8.2em);
+  border-bottom: 1.4px solid #374151;
+  padding: 0 0.28em;
+  text-align: left;
+  font-weight: 700;
+  color: #1f2937;
+  line-height: 1.2;
 }
 
 .a4-study-table {
@@ -2009,6 +2144,8 @@ kbd {
     background: #ffffff !important;
     color: #000000 !important;
     font-size: 11pt !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 
   .no-print {

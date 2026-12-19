@@ -360,7 +360,7 @@
         <div class="print-head-row">
           <div>
             <h2>🖨️ 問題選択 ＆ A4 PDFプリント作成ビルダー</h2>
-            <p class="muted-note">自由な問題ピックアップで「4択穴埋めテスト冊子（別ページ解答つき）」または「暗記チェック一覧シート」をA4印刷・PDF保存できます。</p>
+            <p class="muted-note">自由な問題ピックアップで「4択穴埋めテスト」「カッコ穴埋め書き込みテスト（別ページ解答つき）」「暗記チェック一覧シート」をA4印刷・PDF保存できます。</p>
           </div>
           <button type="button" id="btn-print-exec" class="btn-primary btn-lg">🖨️ A4印刷 / PDFとして保存</button>
         </div>
@@ -368,6 +368,7 @@
         <div class="print-options-grid">
           <div class="print-mode-switch" role="group" aria-label="印刷フォーマット">
             <button type="button" class="mode-btn active" data-print-mode="test">📝 4択穴埋めテスト冊子（解答別紙）</button>
+            <button type="button" class="mode-btn" data-print-mode="write">✏️ カッコ穴埋め書き込みテスト（解答別紙）</button>
             <button type="button" class="mode-btn" data-print-mode="sheet">📋 コロケーション暗記チェック一覧表</button>
           </div>
 
@@ -381,9 +382,32 @@
             <select id="print-font-select" class="ctrl-select"></select>
           </label>
 
-          <label class="field-inline">
+          <label class="field-inline" id="print-photo-opt-wrap" hidden>
             <input type="checkbox" id="print-include-photos" checked />
             <span>暗記表に写真を含める</span>
+          </label>
+        </div>
+
+        <div id="print-write-options" class="print-write-options" hidden>
+          <span class="write-opt-badge">✏️ 書き込み設定</span>
+          <label class="field-inline">
+            <span>穴埋め範囲:</span>
+            <select id="print-write-scope" class="ctrl-select">
+              <option value="key">キー語句 1語をカッコ穴埋め</option>
+              <option value="phrase">コロケーション全体をカッコ穴埋め（複数語）</option>
+            </select>
+          </label>
+          <label class="field-inline">
+            <input type="checkbox" id="print-write-initial" />
+            <span>頭文字ヒントを表示 <code>( m____ )</code></span>
+          </label>
+          <label class="field-inline">
+            <input type="checkbox" id="print-write-wordbank" />
+            <span>語群（Word Bank）を表示</span>
+          </label>
+          <label class="field-inline">
+            <input type="checkbox" id="print-write-ansbox" />
+            <span>上部に解答記入欄ボックスも表示</span>
           </label>
         </div>
 
